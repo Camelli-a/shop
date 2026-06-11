@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "^(/api/.*|/assets/.*|/index\\.html|/favicon\\.ico)$",
+      "destination": "/$1"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
