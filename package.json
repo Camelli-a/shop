@@ -12,6 +12,8 @@
     "test:server": "vitest --run --config vitest.server.config.js",
     "test:server:watch": "vitest --config vitest.server.config.js",
     "build": "vite build",
+    "start": "npm run build && node server/server.js",
+    "serve": "node server/server.js",
     "lint": "eslint .",
     "lint:fix": "eslint --fix",
     "preview": "vite preview",

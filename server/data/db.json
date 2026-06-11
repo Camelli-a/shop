@@ -350,7 +350,19 @@
     }
   ],
   "carts": {
-    "1": []
+    "1": [
+      {
+        "cartKey": "4-进阶版",
+        "goodId": 4,
+        "id": 4,
+        "name": "Apple Watch 黑色运动款智能手表",
+        "img": "/assets/home/jd-04.png",
+        "price": 1299,
+        "sku": "进阶版",
+        "quantity": 1,
+        "selected": true
+      }
+    ]
   },
   "orders": [
     {

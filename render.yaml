@@ -1,0 +1,26 @@
+services:
+  # 后端服务
+  - type: web
+    name: info-management-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm run server
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: NODE_ENV
+        value: production
+    
+  # 前端服务
+  - type: web
+    name: info-management-frontend
+    env: static
+    buildCommand: npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        fromService:
+          name: info-management-backend
+          type: web
+          property: host
+        generateValue: "https://${host}"
